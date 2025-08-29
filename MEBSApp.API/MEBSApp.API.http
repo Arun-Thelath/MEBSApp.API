@@ -1,0 +1,6 @@
+@MEBSApp.API_HostAddress = http://localhost:5161
+
+GET {{MEBSApp.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
